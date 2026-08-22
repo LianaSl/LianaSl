@@ -17,7 +17,7 @@ and completing freeCodeCamp Full-Stack certification.
 ![QA](https://img.shields.io/badge/QA_Testing-4CAF50?style=flat&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ---
 
 ## 🌐 Portfolio
